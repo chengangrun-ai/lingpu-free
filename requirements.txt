@@ -1,0 +1,25 @@
+# 灵谱自由版 · 依赖清单
+# 安装: python -m pip install -r requirements.txt
+
+# --- Web 后端 ---
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+pyjwt>=2.8
+
+# --- MIDI / 乐谱 ---
+mido>=1.3
+music21>=9.0
+
+# --- 乐谱识别 OMR（纯 ONNX，无需 Java）---
+homr>=0.7.0
+
+# --- 音频转录 ---
+librosa>=0.10
+soundfile>=0.12
+
+# --- PDF 处理 ---
+PyMuPDF>=1.23
+
+# --- 数值计算 ---
+numpy>=1.26
